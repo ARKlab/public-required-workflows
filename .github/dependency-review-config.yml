@@ -26,9 +26,11 @@ allow-dependencies-licenses:
   - pkg:npm/react-icons@5.5.0
   - pkg:nuget/AwesomeAssertions
   - pkg:nuget/Microsoft.CodeAnalysis.Analyzers
+  - pkg:nuget/Microsoft.Data.SqlClient.SNI.runtime
   - pkg:nuget/ErrorProne.NET.CoreAnalyzers
   - pkg:nuget/Microsoft.AspNetCore.WebUtilities
   - pkg:nuget/Microsoft.Net.Http.Headers
   - pkg:nuget/Microsoft.Testing.Extensions.HotReload
   - pkg:nuget/Microsoft.Testing.Extensions.Retry
   - pkg:nuget/Microsoft.VisualStudio.Threading.Analyzers
+  - pkg:nuget/MSTest.SourceGeneration
